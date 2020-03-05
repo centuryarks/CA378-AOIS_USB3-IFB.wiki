@@ -1,0 +1,2 @@
+### Keyword
+Installation [[EN]](https://github.com/centuryarks/CA378-AOIS_USB3-IFB/wiki/Frequently-Asked-Questions#about-installation-failure) / [[JP]](https://github.com/centuryarks/CA378-AOIS_USB3-IFB/wiki/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F%E3%81%A8%E5%9B%9E%E7%AD%94#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
